@@ -3,18 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>만든 사람 소개</title>
+  <title>소개 - 고양이 도감</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <nav>
-    <a href="index.html">홈</a>
-    <a href="about.html">소개</a>
-  </nav>
-  <h1>만든 사람 소개</h1>
-  <p>이름을 저장하면 홈 화면에 인사말이 나와요.</p>
-  <input id="name" placeholder="별명">
-  <button id="saveBtn">저장하고 홈으로</button>
+
+  <header class="hero">
+    <nav>
+      <a href="index.html">홈</a>
+      <a class="now" href="about.html">소개</a>
+    </nav>
+    <div class="hero-in">
+      <div class="hero-text">
+        <h1>반가워요!</h1>
+        <p class="lead">고양이를 좋아해서 만든 도감이에요. 별명을 알려 주면 홈 화면에서 인사할게요.</p>
+        <label for="name">별명</label>
+        <div class="row">
+          <input id="name" placeholder="예: 치즈집사">
+          <button id="saveBtn">저장하고 홈으로</button>
+        </div>
+      </div>
+      <img src="images/cat.png" alt="고양이 그림" width="360" height="360">
+    </div>
+  </header>
+
+  <footer>HTML, CSS, JavaScript로 만든 수업 예시 사이트예요.</footer>
+
   <script src="about.js"></script>
 </body>
 </html>

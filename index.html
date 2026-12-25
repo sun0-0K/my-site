@@ -4,20 +4,45 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>고양이 도감</title>
+  <!-- 제목에 쓰는 둥근 글꼴 (Google Fonts) -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <nav>
-    <a href="index.html">홈</a>
-    <a href="about.html">소개</a>
-    <button id="modeBtn">어둡게</button>
-  </nav>
-  <h1>고양이 도감</h1>
-  <p id="greeting"></p>
-  <p>고양이를 좋아하는 이유와 품종을 소개해요.</p>
-  <img src="images/cat.png" alt="고양이 그림" width="220">
-  <ul id="list"></ul>
-  <button id="likeBtn">좋아요 <span id="count">0</span></button>
+
+  <!-- 노란 첫 화면 -->
+  <header class="hero">
+    <nav>
+      <a class="now" href="index.html">홈</a>
+      <a href="about.html">소개</a>
+      <button id="modeBtn">어둡게</button>
+    </nav>
+    <div class="hero-in">
+      <div class="hero-text">
+        <p id="greeting"></p>
+        <h1>고양이 도감</h1>
+        <p class="lead">동네에서, 친구 집에서 만난 그 고양이. 어떤 고양이인지 찾아보세요.</p>
+        <button id="likeBtn">좋아요 <span id="count">0</span></button>
+      </div>
+      <img src="images/Cat.png" alt="고양이 그림" width="360" height="360">
+    </div>
+  </header>
+
+  <main>
+    <h2>고양이 세 친구</h2>
+    <!-- 카드는 main.js가 채워요 -->
+    <ul id="list"></ul>
+
+    <h2>알아 두면 좋은 고양이 말</h2>
+    <dl>
+      <div><dt>골골송</dt><dd>목에서 나는 골골 소리. 기분이 편할 때 자주 들려요.</dd></div>
+      <div><dt>꾹꾹이</dt><dd>앞발로 이불이나 배를 번갈아 누르는 행동이에요.</dd></div>
+      <div><dt>식빵 자세</dt><dd>앞발을 몸 아래로 넣고 웅크린 모습이 식빵을 닮았어요.</dd></div>
+    </dl>
+  </main>
+
+  <footer>HTML, CSS, JavaScript로 만든 수업 예시 사이트예요.</footer>
+
   <script src="main.js"></script>
 </body>
 </html>

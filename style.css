@@ -1,9 +1,75 @@
-body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: sans-serif; background: #fff8ec; }
-nav { display: flex; gap: 20px; align-items: center; }
-h1 { color: #b5651d; }
-ul { padding: 0; list-style: none; }
-li { background: #ffe8c7; padding: 12px; margin: 8px 0; border-radius: 10px; }
-button { padding: 8px 16px; border: 0; border-radius: 10px; background: #b5651d; color: white; cursor: pointer; }
-.dark { background: #222; color: white; }
-.dark li { background: #444; }
-.dark a { color: #ffd59a; }
+/* 자주 쓰는 색을 한곳에 모아 두기 */
+:root {
+  --yellow: #ffc93c;
+  --ink: #2b2a33;
+  --paper: #ffffff;
+  --soft: #5b5966;
+  --line: #e4e3ea;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; font-size: 17px; line-height: 1.65; color: var(--ink); background: var(--paper); word-break: keep-all; }
+h1, h2, h3, dt, nav a, button { font-family: "Jua", sans-serif; font-weight: 400; }
+
+/* 첫 화면 */
+.hero { background: var(--yellow); color: #2b2a33; overflow: hidden; }
+nav, .hero-in, main, footer { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+nav { display: flex; align-items: center; gap: 8px; padding-top: 18px; }
+nav a { padding: 8px 18px; border-radius: 99px; color: #2b2a33; font-size: 19px; text-decoration: none; }
+nav a:hover { background: #ffdc7d; }
+nav .now { background: #fff; }
+nav button { margin-left: auto; }
+.hero-in { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; }
+.hero-text { align-self: center; padding: 28px 0 44px; }
+.hero img { display: block; flex-shrink: 0; }
+h1 { margin: 0; font-size: 92px; line-height: 1.1; }
+.lead { max-width: 25em; margin: 14px 0 26px; font-size: 20px; }
+#greeting { margin: 0 0 6px; font-weight: 700; }
+
+/* 버튼과 입력 칸 */
+button { min-height: 44px; padding: 8px 20px; border: 0; border-radius: 99px; background: #2b2a33; color: #fff; font-size: 18px; cursor: pointer; }
+button:hover { background: #4a4857; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #1f6feb; outline-offset: 3px; }
+#likeBtn { min-height: 54px; padding: 10px 28px; font-size: 22px; }
+#count { margin-left: 6px; color: var(--yellow); }
+label { display: block; margin-bottom: 6px; font-weight: 700; }
+.row { display: flex; flex-wrap: wrap; gap: 10px; }
+input { width: 240px; min-height: 48px; padding: 8px 18px; border: 2px solid #2b2a33; border-radius: 99px; background: #fff; color: #2b2a33; font: inherit; }
+
+/* 고양이 카드 */
+h2 { margin: 52px 0 18px; font-size: 34px; }
+ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin: 0; padding: 0; list-style: none; }
+li { overflow: hidden; border: 2px solid var(--line); border-radius: 22px; }
+li img { display: block; width: 100%; height: 210px; padding: 20px; object-fit: contain; }
+li:nth-child(1) img { background: #cfe8c4; }
+li:nth-child(2) img { background: #c9def5; }
+li:nth-child(3) img { background: #f9c8cf; }
+h3 { margin: 16px 20px 4px; font-size: 25px; }
+li p { margin: 0 20px 22px; color: var(--soft); }
+
+/* 고양이 말 */
+dl { margin: 0; border-top: 2px solid var(--ink); }
+dl div { display: flex; gap: 24px; padding: 16px 4px; border-bottom: 1px solid var(--line); }
+dt { width: 130px; flex-shrink: 0; font-size: 22px; }
+dd { margin: 3px 0 0; }
+footer { padding-top: 48px; padding-bottom: 40px; color: var(--soft); font-size: 15px; }
+
+/* 어두운 화면 */
+.dark { --ink: #f5f4f8; --paper: #22212a; --soft: #bdbbc9; --line: #44424f; }
+.dark .hero { background: #37343f; color: #fff; }
+.dark nav a { color: #fff; }
+.dark nav a:hover { background: #4d4a58; }
+.dark nav .now { background: var(--yellow); color: #2b2a33; }
+.dark button { background: var(--yellow); color: #2b2a33; }
+.dark #count { color: #2b2a33; }
+
+/* 휴대폰 */
+@media (max-width: 760px) {
+  nav, .hero-in, main, footer { padding-left: 20px; padding-right: 20px; }
+  .hero-in { flex-direction: column; gap: 0; }
+  .hero-text { align-self: stretch; padding: 24px 0 16px; }
+  .hero img { align-self: center; width: 260px; height: 260px; }
+  h1 { font-size: 60px; }
+  ul { grid-template-columns: 1fr; }
+  dl div { flex-direction: column; gap: 0; }
+}
