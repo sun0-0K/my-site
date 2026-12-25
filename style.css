@@ -19,11 +19,11 @@ nav a { padding: 8px 18px; border-radius: 99px; color: #2b2a33; font-size: 19px;
 nav a:hover { background: #ffdc7d; }
 nav .now { background: #fff; }
 nav button { margin-left: auto; }
-.hero-in { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; }
+.hero-in { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
 .hero-text { align-self: center; padding: 28px 0 44px; }
-.hero img { display: block; flex-shrink: 0; }
+.hero img { display: block; flex-shrink: 0; margin: 20px 0 44px; border-radius: 32px; }
 h1 { margin: 0; font-size: 92px; line-height: 1.1; }
-.lead { max-width: 25em; margin: 14px 0 26px; font-size: 20px; }
+.lead { max-width: 21em; margin: 14px 0 26px; font-size: 20px; }
 #greeting { margin: 0 0 6px; font-weight: 700; }
 
 /* 버튼과 입력 칸 */
@@ -40,10 +40,7 @@ input { width: 240px; min-height: 48px; padding: 8px 18px; border: 2px solid #2b
 h2 { margin: 52px 0 18px; font-size: 34px; }
 ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin: 0; padding: 0; list-style: none; }
 li { overflow: hidden; border: 2px solid var(--line); border-radius: 22px; }
-li img { display: block; width: 100%; height: 210px; padding: 20px; object-fit: contain; }
-li:nth-child(1) img { background: #cfe8c4; }
-li:nth-child(2) img { background: #c9def5; }
-li:nth-child(3) img { background: #f9c8cf; }
+li img { display: block; width: 100%; height: 240px; object-fit: cover; }
 h3 { margin: 16px 20px 4px; font-size: 25px; }
 li p { margin: 0 20px 22px; color: var(--soft); }
 
@@ -68,7 +65,7 @@ footer { padding-top: 48px; padding-bottom: 40px; color: var(--soft); font-size:
   nav, .hero-in, main, footer { padding-left: 20px; padding-right: 20px; }
   .hero-in { flex-direction: column; gap: 0; }
   .hero-text { align-self: stretch; padding: 24px 0 16px; }
-  .hero img { align-self: center; width: 260px; height: 260px; }
+  .hero img { align-self: center; width: 100%; height: auto; margin: 0 0 28px; }
   h1 { font-size: 60px; }
   ul { grid-template-columns: 1fr; }
   dl div { flex-direction: column; gap: 0; }

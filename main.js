@@ -17,7 +17,7 @@ likeBtn.addEventListener("click", () => {
   document.querySelector("#count").textContent = likes;
 });
 
-// 고양이 카드 (이름, 그림, 설명을 같은 순서로 적기)
+// 고양이 카드 (이름, 사진, 설명을 같은 순서로 적기)
 const names = ["코리안 숏헤어", "러시안 블루", "페르시안"];
 const images = ["korean.png", "russian.png", "persian.png"];
 const infos = [
@@ -28,7 +28,7 @@ const infos = [
 const list = document.querySelector("#list");
 for (let i = 0; i < names.length; i++) {
   list.innerHTML +=
-    "<li><img src='images/" + images[i] + "' alt='" + names[i] + " 그림'>" +
+    "<li><img src='images/" + images[i] + "' alt='" + names[i] + " 사진'>" +
     "<h3>" + names[i] + "</h3><p>" + infos[i] + "</p></li>";
 }
 
