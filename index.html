@@ -2,10 +2,22 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
-  <title>첫 배포</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>고양이 도감</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>첫 배포 성공!</h1>
-  <p>안녕하세요, 제 사이트예요.</p>
+  <nav>
+    <a href="index.html">홈</a>
+    <a href="about.html">소개</a>
+    <button id="modeBtn">어둡게</button>
+  </nav>
+  <h1>고양이 도감</h1>
+  <p id="greeting"></p>
+  <p>고양이를 좋아하는 이유와 품종을 소개해요.</p>
+  <img src="images/Cat.png" alt="고양이 그림" width="220">
+  <ul id="list"></ul>
+  <button id="likeBtn">좋아요 <span id="count">0</span></button>
+  <script src="main.js"></script>
 </body>
 </html>

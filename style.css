@@ -1,0 +1,9 @@
+body { max-width: 800px; margin: 0 auto; padding: 24px; font-family: sans-serif; background: #fff8ec; }
+nav { display: flex; gap: 20px; align-items: center; }
+h1 { color: #b5651d; }
+ul { padding: 0; list-style: none; }
+li { background: #ffe8c7; padding: 12px; margin: 8px 0; border-radius: 10px; }
+button { padding: 8px 16px; border: 0; border-radius: 10px; background: #b5651d; color: white; cursor: pointer; }
+.dark { background: #222; color: white; }
+.dark li { background: #444; }
+.dark a { color: #ffd59a; }
